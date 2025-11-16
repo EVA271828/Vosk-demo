@@ -36,3 +36,5 @@ build/
 
 ### Mac OS ###
 .DS_Store
+/models/
+/ffmpeg-master-latest-win64-gpl-shared/
